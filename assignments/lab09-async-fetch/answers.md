@@ -16,7 +16,7 @@ main();
 console.log("C");
 ```
 
-- W1 Which letter is printed LAST (A / B / C): C
+- W1 Which letter is printed LAST (A / B / C): B
 - W2 How many `await`s does it take to get an object from `fetch` (a number): 2
 - W3 The kitchen sends text that is not JSON, so `response.json()` fails. Which block runs next (try / catch): catch
 - W4 Which file ending tells Node that a file is CommonJS (cjs / mjs): cjs
