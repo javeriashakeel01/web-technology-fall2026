@@ -30,7 +30,7 @@ function validateBook(req, res, next) {
 // B2: Check whether the ID is valid
 function checkId(req, res, next) {
   if (!mongoose.isValidObjectId(req.params.id)) {
-    return res.status(400).json({ error: "Invalid book ID" });
+    return res.status(404).json({ error: "Book not found" });
   }
 
   next();
