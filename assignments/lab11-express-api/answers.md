@@ -20,4 +20,5 @@ Your answer: The URL ID was a string, but the book ID was a number. Converting r
 
 ## Q2. A web page with a form can already check that the title is not empty. Why must `validateBook` check it again on the server?
 
-Your answer: Browser validation can be bypassed. Server validation protects the API from invalid data.
+Your answer: 1. Browser validation can be bypassed by users.
+2. Server validation prevents invalid data from entering the API.
